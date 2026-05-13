@@ -36,7 +36,8 @@ This repo contains Logisim circuit files for all lab experiments covering combin
 - Boolean function implementation beyond standard SOP
 - Cross flip-flop implementations — each flip-flop (SR, JK, D, T) built using every other type
 - Additional counters — MOD-6, MOD-14, and MOD-60
-
+- Serial-in Serial-out Register, Parallel-in Parallel-out Register
+- Serial-in Parallel-out Register, Parallel-in Serial-out Register
 ---
 
 ## 🎯 Purpose
